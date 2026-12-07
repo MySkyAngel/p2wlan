@@ -7,7 +7,7 @@ require (
 	github.com/gorilla/websocket v1.5.4-0.20240701034025-d67f41855da4
 	github.com/quic-go/quic-go v0.66.0
 	golang.org/x/crypto v0.57.0
-	modernc.org/sqlite v1.63.0
+	modernc.org/sqlite v1.64.0
 )
 
 require golang.org/x/net v0.58.0 // indirect
