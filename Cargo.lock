@@ -2466,7 +2466,7 @@ dependencies = [
  "chacha20poly1305",
  "ed25519-dalek",
  "hex",
- "rand 0.8.7",
+ "rand 0.10.2",
  "rand_core 0.6.4",
  "subtle",
  "thiserror 2.0.21",
@@ -2481,7 +2481,7 @@ dependencies = [
  "if-addrs",
  "p2pnet-crypto",
  "p2pnet-netbind",
- "rand 0.8.7",
+ "rand 0.10.2",
  "ring",
  "serde",
  "serde_json",
@@ -2512,7 +2512,7 @@ dependencies = [
  "jsonwebtoken",
  "p2pnet-netbind",
  "quinn",
- "rand 0.8.7",
+ "rand 0.10.2",
  "rcgen",
  "rustls",
  "rustls-native-certs",
@@ -2547,7 +2547,7 @@ dependencies = [
  "hex",
  "p2pnet-crypto",
  "p2pnet-tun",
- "rand 0.8.7",
+ "rand 0.10.2",
  "subtle",
  "thiserror 2.0.21",
  "tracing",
@@ -2563,7 +2563,7 @@ dependencies = [
  "p2pnet-netbind",
  "p2pnet-tun",
  "p2wlan-daemon",
- "rand 0.8.7",
+ "rand 0.10.2",
  "serde",
  "serde_json",
  "tokio",
@@ -2610,7 +2610,7 @@ dependencies = [
  "p2pnet-relay",
  "p2pnet-tun",
  "p2pnet-wireguard",
- "rand 0.8.7",
+ "rand 0.10.2",
  "rcgen",
  "reqwest",
  "rustls",
@@ -2661,7 +2661,7 @@ dependencies = [
  "arboard",
  "hex",
  "p2wlan-desktop-host",
- "rand 0.8.7",
+ "rand 0.10.2",
  "reqwest",
  "serde_json",
  "trayicon",
@@ -2950,22 +2950,11 @@ checksum = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
 
 [[package]]
 name = "rand"
-version = "0.8.7"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "22f6172bdec972074665ed81ed53b71da00bfc44b65a753cfde883ec4c702a1a"
-dependencies = [
- "libc",
- "rand_chacha 0.3.1",
- "rand_core 0.6.4",
-]
-
-[[package]]
-name = "rand"
 version = "0.9.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b9ef1d0d795eb7d84685bca4f72f3649f064e6641543d3a8c415898726a57b41"
 dependencies = [
- "rand_chacha 0.9.0",
+ "rand_chacha",
  "rand_core 0.9.5",
 ]
 
@@ -2978,16 +2967,6 @@ dependencies = [
  "chacha20 0.10.2",
  "getrandom 0.4.3",
  "rand_core 0.10.1",
-]
-
-[[package]]
-name = "rand_chacha"
-version = "0.3.1"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "e6c10a63a0fa32252be49d21e7709d4d4baf8d231c2dbce1eaa8141b9b127d88"
-dependencies = [
- "ppv-lite86",
- "rand_core 0.6.4",
 ]
 
 [[package]]
